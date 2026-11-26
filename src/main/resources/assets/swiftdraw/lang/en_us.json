@@ -1,0 +1,20 @@
+{
+  "swiftdraw.command.status": "SwiftDraw %s · %s of %s modules enabled",
+  "swiftdraw.command.status.mods": "Sodium %s · Lightshade %s",
+  "swiftdraw.command.mod.absent": "(absent)",
+  "swiftdraw.command.module.on": "%s enabled",
+  "swiftdraw.command.module.off": "%s disabled",
+  "swiftdraw.command.module.off_reason": "%s disabled · %s",
+  "swiftdraw.command.stats.frames": "%s frame samples · %s ms average · %s ms p95",
+  "swiftdraw.command.stats.layout": "Text layout · %s hits · %s misses · %s bypasses",
+  "swiftdraw.command.stats.width": "Text width · %s hits · %s misses · %s blank sign lines skipped",
+  "swiftdraw.command.stats.maps": "Maps · %s dirty requests skipped · %s dirty requests forwarded · %s decoration hits · %s misses",
+  "swiftdraw.command.stats.map_item_models": "Item frame models · %s skipped for maps · %s resolved",
+  "swiftdraw.command.stats.features": "Features · %s material hits · %s misses · particles · %s fast lookups · %s slow lookups",
+  "swiftdraw.command.stats.gui": "GUI · %s layer shortcuts · %s scans skipped · %s glyph poses reused",
+  "swiftdraw.command.stats.gui_text": "GUI text cache · %s hits · %s misses · %s bypasses",
+  "swiftdraw.command.reset": "SwiftDraw statistics reset.",
+  "swiftdraw.command.hud.on": "SwiftDraw overlay enabled.",
+  "swiftdraw.command.hud.off": "SwiftDraw overlay disabled.",
+  "swiftdraw.hud.frame_time": "SwiftDraw · %s ms avg · %s ms p95"
+}

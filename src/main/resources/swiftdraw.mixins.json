@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "package": "no.julian.swiftdraw.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "no.julian.swiftdraw.config.SwiftDrawMixinPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "MinecraftLifecycleMixin",
+    "GuiHudMixin",
+    "GuiRenderStateMixin",
+    "GuiNodeBoundsMixin",
+    "GuiTextGlyphMixin",
+    "GuiTextRenderStateMixin",
+    "TextFeatureRendererMixin",
+    "FontProviderInvalidationMixin",
+    "AbstractSignRendererMixin",
+    "SignFontGlyphMixin",
+    "SubmitNodeCollectionMixin",
+    "MapPacketMixin",
+    "MapTextureResetMixin",
+    "MapTextureUploadMixin",
+    "MapRendererMixin",
+    "MapDecorationDataMixin",
+    "MapDecorationAtlasMixin",
+    "ItemFrameRendererMixin",
+    "RenderTypeFeatureGroupMixin",
+    "QuadParticleRenderStateMixin"
+  ]
+}

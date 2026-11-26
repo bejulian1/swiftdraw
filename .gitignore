@@ -1,0 +1,16 @@
+/build/
+/dist/
+/libs/
+/logs/
+/bench/build/
+/bench/.gradle/
+/docs/research-*.md
+/docs/review-*.md
+__pycache__/
+*.py[cod]
+*.class
+*.log
+*.jar
+!bench/gradle/wrapper/gradle-wrapper.jar
+*.zip
+.DS_Store

@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a renderer optimization, diagnostic, tool or documentation change.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - GUI, text or signs
+        - Maps or item frames
+        - Features or particles
+        - Diagnostics or compatibility
+        - Tools or documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the scene or workflow and who runs into the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a successful change look like?
+      description: For render changes, describe the expected appearance and any measurements that could verify the improvement.
+    validations:
+      required: true

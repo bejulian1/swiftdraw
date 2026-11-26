@@ -1,0 +1,42 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.17.21' }
+
+version = '0.1.0'
+group = 'no.julian.swiftdraw'
+
+repositories { mavenCentral() }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    // The orchestrator stages the distribution jar with its nested modules.
+    compileOnly "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.compilerArgs += '-proc:none'
+}
+
+loom {
+    runs {
+        client {
+            runDir 'build/run'
+            programArgs '--graphicsBackend', 'VULKAN'
+            programArgs '--username', 'SwiftDrawBench', '--uuid', '00000000-0000-3000-8000-000000000263'
+            vmArgs '-Xmx4G'
+            [
+                mode: 'visual', scene: 'signs', profile: 'baseline',
+                out: layout.buildDirectory.dir('bench-manual').get().asFile.absolutePath,
+                warmupSec: '10', scoreSec: '20', settleTicks: '120',
+                width: '1280', height: '720', expectedDevice: 'RTX 2080'
+            ].each { key, value ->
+                def propertyName = 'bench' + key.capitalize()
+                property("swiftdraw.bench.${key}", providers.gradleProperty(propertyName).getOrElse(value))
+            }
+        }
+    }
+}

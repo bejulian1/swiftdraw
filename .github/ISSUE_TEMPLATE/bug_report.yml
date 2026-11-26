@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a visual difference, performance regression or client failure.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected. For a rendering issue, attach matching views if available.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the scene, affected objects and any resource pack or shader settings needed.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Client and rendering environment
+      description: Include exact versions and your GPU, driver, operating system and graphics backend.
+      placeholder: |
+        SwiftDraw, Minecraft, Java, Fabric Loader and Fabric API
+        GPU, driver, OS and backend
+        Sodium, Lightshade, ImmediatelyFast or other rendering mods
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Diagnostics or measurements
+      description: Include relevant module states, settings or a sanitized log excerpt. For timings, include the baseline, resolution and measurement window.

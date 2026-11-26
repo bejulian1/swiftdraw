@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy and private reporting
+    url: https://github.com/bejulian1/swiftdraw/security/policy
+    about: Follow the private reporting process for a suspected vulnerability.

@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "no.julian.swiftdraw.bench.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MinecraftMixin",
+    "CameraMixin",
+    "GameRendererMixin",
+    "LightshadeRendererMixin",
+    "LevelRendererMixin",
+    "GuiRendererMixin",
+    "ParticleEngineMixin",
+    "ParticlesRenderStateMixin",
+    "QuadCountAccessor",
+    "BannerRendererMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

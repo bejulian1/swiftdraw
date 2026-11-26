@@ -1,0 +1,20 @@
+{
+  "swiftdraw.command.status": "SwiftDraw %s · %s av %s moduler aktivert",
+  "swiftdraw.command.status.mods": "Sodium %s · Lightshade %s",
+  "swiftdraw.command.mod.absent": "(ikke installert)",
+  "swiftdraw.command.module.on": "%s aktivert",
+  "swiftdraw.command.module.off": "%s deaktivert",
+  "swiftdraw.command.module.off_reason": "%s deaktivert · %s",
+  "swiftdraw.command.stats.frames": "%s målinger · %s ms i snitt · %s ms p95",
+  "swiftdraw.command.stats.layout": "Tekstoppsett · %s treff · %s bom · %s ganger uten oppslag",
+  "swiftdraw.command.stats.width": "Tekstbredde · %s treff · %s bom · %s tomme skiltlinjer hoppet over",
+  "swiftdraw.command.stats.maps": "Kart · %s forespørsler om teksturoppdatering hoppet over · %s videresendt · %s treff for dekorasjoner · %s bom",
+  "swiftdraw.command.stats.map_item_models": "Gjenstandsmodeller i rammer · %s hoppet over for kart · %s hentet",
+  "swiftdraw.command.stats.features": "Materialer · %s treff · %s bom · partikler · %s raske oppslag · %s langsomme oppslag",
+  "swiftdraw.command.stats.gui": "GUI · %s lagsnarveier · %s søk hoppet over · %s gjenbrukte tegntransformasjoner",
+  "swiftdraw.command.stats.gui_text": "Hurtiglager for GUI-tekst · %s treff · %s bom · %s ganger uten oppslag",
+  "swiftdraw.command.reset": "SwiftDraw-statistikken er nullstilt.",
+  "swiftdraw.command.hud.on": "SwiftDraw-visningen er aktivert.",
+  "swiftdraw.command.hud.off": "SwiftDraw-visningen er deaktivert.",
+  "swiftdraw.hud.frame_time": "SwiftDraw · %s ms i snitt · %s ms p95"
+}
